@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "gtmfissionreactor:block/triple_pu241_fuel_block"
+        }
+    }
+}

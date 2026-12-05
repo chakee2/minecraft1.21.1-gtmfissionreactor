@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gtmfissionreactor:item/fuel_block_exchanger"
+  }
+}

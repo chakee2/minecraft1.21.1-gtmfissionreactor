@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "gtmfissionreactor:block/pu241_fuel_block_moderately_decayed"
+        }
+    }
+}

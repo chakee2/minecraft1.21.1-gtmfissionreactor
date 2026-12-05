@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PCP",
+    "EHE",
+    "KTK"
+  ],
+  "key": {
+    "C": { "tag": "gtceu:circuits/iv" },
+    "P": { "item": "gtmfissionreactor:reactor_casing" },
+    "H": { "item": "gtceu:iv_machine_hull" },
+    "K": { "item": "gtceu:platinum_single_cable" },
+    "T": { "item": "gtceu:tungsten_steel_plate" },
+    "E": { "item": "gtceu:iv_electric_piston" }
+  },
+  "result": {
+    "count": 1,
+    "id": "gtmfissionreactor:reactor_smart_casing"
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "gtmfissionreactor:block/neutronium_absorber"
+        }
+    }
+}

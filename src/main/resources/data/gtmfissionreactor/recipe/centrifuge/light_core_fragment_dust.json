@@ -1,0 +1,63 @@
+{
+    "type":  "gtceu:centrifuge",
+    "duration":  200,
+    "tickInputs":  {
+                       "gtceu:eu":  [
+                                        {
+                                            "content":  480
+                                        }
+                                    ]
+                   },
+    "inputs":  {
+                   "gtceu:item":  [
+                                      {
+                                          "content":  {
+                                                          "ingredient":  {
+                                                                             "item":  "gtmfissionreactor:light_core_fragment_dust"
+                                                                         },
+                                                          "count":  7
+                                                      }
+                                      }
+                                  ]
+               },
+    "outputs":  {
+                    "gtceu:item":  [
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtceu:ruthenium_dust"
+                                                                          }
+                                                       }
+                                       },
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtceu:molybdenum_dust"
+                                                                          }
+                                                       }
+                                       },
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtceu:barium_dust"
+                                                                          }
+                                                       }
+                                       },
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtceu:heavy_rare_earth_sludge_dust"
+                                                                          }
+                                                       }
+                                       },
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtceu:light_rare_earth_sludge_dust"
+                                                                          },
+                                                           "count":  3
+                                                       }
+                                       }
+                                   ]
+                }
+}

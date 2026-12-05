@@ -1,0 +1,43 @@
+{
+    "type":  "gtceu:macerator",
+    "duration":  400,
+    "tickInputs":  {
+                       "gtceu:eu":  [
+                                        {
+                                            "content":  2
+                                        }
+                                    ]
+                   },
+    "inputs":  {
+                   "gtceu:item":  [
+                                      {
+                                          "content":  {
+                                                          "ingredient":  {
+                                                                             "item":  "gtmfissionreactor:triple_pu241_fuel_block_fully_decayed"
+                                                                         },
+                                                          "count":  1
+                                                      }
+                                      }
+                                  ]
+               },
+    "outputs":  {
+                    "gtceu:item":  [
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtmfissionreactor:heavy_core_fragment_dust"
+                                                                          },
+                                                           "count":  24
+                                                       }
+                                       },
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtmfissionreactor:light_core_fragment_dust"
+                                                                          },
+                                                           "count":  24
+                                                       }
+                                       }
+                                   ]
+                }
+}

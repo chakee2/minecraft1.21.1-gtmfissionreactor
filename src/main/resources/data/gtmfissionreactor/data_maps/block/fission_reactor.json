@@ -1,0 +1,13 @@
+{
+    "values": {
+        "gtmfissionreactor:fission_reactor": {
+            "cycle_ticks": 100,
+            "power_factor": 2.0E-7,
+            "heat_decay_ratio": 0.03,
+            "heat_decay_flat": 200000,
+            "overheat_kelvin_per_power": 100.0,
+            "max_explosion_power": 64.0,
+            "overheat_chance_factor": 1.0
+        }
+    }
+}

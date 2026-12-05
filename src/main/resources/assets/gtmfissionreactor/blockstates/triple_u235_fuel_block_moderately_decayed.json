@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "gtmfissionreactor:block/triple_u235_fuel_block_moderately_decayed"
+        }
+    }
+}

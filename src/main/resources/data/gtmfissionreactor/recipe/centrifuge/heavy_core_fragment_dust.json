@@ -1,0 +1,66 @@
+{
+    "type":  "gtceu:centrifuge",
+    "duration":  200,
+    "tickInputs":  {
+                       "gtceu:eu":  [
+                                        {
+                                            "content":  480
+                                        }
+                                    ]
+                   },
+    "inputs":  {
+                   "gtceu:item":  [
+                                      {
+                                          "content":  {
+                                                          "ingredient":  {
+                                                                             "item":  "gtmfissionreactor:heavy_core_fragment_dust"
+                                                                         },
+                                                          "count":  7
+                                                      }
+                                      }
+                                  ]
+               },
+    "outputs":  {
+                    "gtceu:item":  [
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtceu:iodine_dust"
+                                                                          }
+                                                       }
+                                       },
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtceu:yttrium_dust"
+                                                                          }
+                                                       }
+                                       },
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtceu:heavy_rare_earth_sludge_dust"
+                                                                          },
+                                                           "count":  3
+                                                       }
+                                       },
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtceu:light_rare_earth_sludge_dust"
+                                                                          }
+                                                       }
+                                       }
+                                   ],
+                    "gtceu:fluid":  [
+                                        {
+                                            "content":  {
+                                                            "ingredient":  {
+                                                                               "fluid":  "gtceu:xenon"
+                                                                           },
+                                                            "amount":  1000
+                                                        }
+                                        }
+                                    ]
+                }
+}

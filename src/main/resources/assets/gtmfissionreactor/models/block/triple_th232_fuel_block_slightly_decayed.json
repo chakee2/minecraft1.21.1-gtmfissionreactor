@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "gtmfissionreactor:block/triple_th232_fuel_block_slightly_decayed"
+  }
+}

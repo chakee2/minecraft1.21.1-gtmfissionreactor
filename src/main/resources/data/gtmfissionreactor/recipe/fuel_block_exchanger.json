@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EQS",
+    "CFC",
+    "ROR"
+  ],
+  "key": {
+    "E": { "item": "gtceu:luv_emitter" },
+    "Q": { "item": "gtceu:quantum_eye" },
+    "S": { "item": "gtceu:luv_sensor" },
+    "C": { "tag": "gtceu:circuits/luv" },
+    "F": { "item": "gtceu:luv_field_generator" },
+    "R": { "item": "gtceu:rhodium_plated_palladium_plate" },
+    "O": { "item": "gtceu:lapotronic_energy_orb_cluster" }
+  },
+  "result": {
+    "count": 1,
+    "id": "gtmfissionreactor:fuel_block_exchanger"
+  }
+}

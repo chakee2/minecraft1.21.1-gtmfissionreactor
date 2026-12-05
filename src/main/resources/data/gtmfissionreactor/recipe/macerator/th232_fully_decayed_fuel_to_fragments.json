@@ -1,0 +1,42 @@
+{
+    "type":  "gtceu:macerator",
+    "duration":  400,
+    "tickInputs":  {
+                       "gtceu:eu":  [
+                                        {
+                                            "content":  2
+                                        }
+                                    ]
+                   },
+    "inputs":  {
+                   "gtceu:item":  [
+                                      {
+                                          "content":  {
+                                                          "ingredient":  {
+                                                                             "item":  "gtmfissionreactor:th232_fuel_block_fully_decayed"
+                                                                         }
+                                                      }
+                                      }
+                                  ]
+               },
+    "outputs":  {
+                    "gtceu:item":  [
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtmfissionreactor:uranium_233_dust"
+                                                                          },
+                                                           "count":  5
+                                                       }
+                                       },
+                                       {
+                                           "content":  {
+                                                           "ingredient":  {
+                                                                              "item":  "gtceu:thorium_dust"
+                                                                          },
+                                                           "count":  11
+                                                       }
+                                       }
+                                   ]
+                }
+}

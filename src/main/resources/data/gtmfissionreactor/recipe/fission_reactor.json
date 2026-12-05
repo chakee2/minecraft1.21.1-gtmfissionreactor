@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CPC",
+    "GHG",
+    "RQR"
+  ],
+  "key": {
+    "C": { "tag": "gtceu:circuits/iv" },
+    "P": { "item": "gtmfissionreactor:reactor_casing" },
+    "G": { "item": "gtceu:laminated_glass" },
+    "H": { "item": "gtceu:iv_machine_hull" },
+    "R": { "item": "gtceu:platinum_quadruple_cable" },
+    "Q": { "item": "gtceu:iv_fluid_regulator" }
+  },
+  "result": {
+    "count": 1,
+    "id": "gtmfissionreactor:fission_reactor"
+  }
+}

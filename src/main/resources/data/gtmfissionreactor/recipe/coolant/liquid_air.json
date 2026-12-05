@@ -1,0 +1,13 @@
+{
+  "type": "gtmfissionreactor:coolant",
+  "duration": 100,
+  "data": {
+    "cooling": 200,
+    "hide_duration": true
+  },
+  "inputs": {
+    "gtceu:fluid": [
+      { "content": { "ingredient": { "fluid": "gtceu:liquid_air" }, "amount": 16000 } }
+    ]
+  }
+}

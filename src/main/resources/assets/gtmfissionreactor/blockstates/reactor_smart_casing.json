@@ -1,0 +1,16 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "gtmfissionreactor:block/reactor_smart_casing"
+                                      },
+                     "facing=south":  {
+                                          "model":  "gtmfissionreactor:block/reactor_smart_casing"
+                                      },
+                     "facing=west":  {
+                                         "model":  "gtmfissionreactor:block/reactor_smart_casing"
+                                     },
+                     "facing=east":  {
+                                         "model":  "gtmfissionreactor:block/reactor_smart_casing"
+                                     }
+                 }
+}

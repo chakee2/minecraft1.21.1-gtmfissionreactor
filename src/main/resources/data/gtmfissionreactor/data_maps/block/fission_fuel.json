@@ -1,0 +1,64 @@
+{
+    "values": {
+        "gtmfissionreactor:u235_fuel_block": {
+            "max_durability": 5000,
+            "heat_per_face": 2,
+            "durability_loss": 1
+        },
+        "gtmfissionreactor:triple_u235_fuel_block": {
+            "max_durability": 15000,
+            "heat_per_face": 4,
+            "durability_loss": 1
+        },
+        "gtmfissionreactor:u238_fuel_block": {
+            "max_durability": 3000,
+            "heat_per_face": 0.2,
+            "durability_loss": 0.1
+        },
+        "gtmfissionreactor:triple_u238_fuel_block": {
+            "max_durability": 9000,
+            "heat_per_face": 0.4,
+            "durability_loss": 0.1
+        },
+        "gtmfissionreactor:pu239_fuel_block": {
+            "max_durability": 4000,
+            "heat_per_face": 2.5,
+            "durability_loss": 1.5
+        },
+        "gtmfissionreactor:triple_pu239_fuel_block": {
+            "max_durability": 12000,
+            "heat_per_face": 5,
+            "durability_loss": 1.5
+        },
+        "gtmfissionreactor:pu241_fuel_block": {
+            "max_durability": 8000,
+            "heat_per_face": 3,
+            "durability_loss": 1
+        },
+        "gtmfissionreactor:triple_pu241_fuel_block": {
+            "max_durability": 24000,
+            "heat_per_face": 6,
+            "durability_loss": 1
+        },
+        "gtmfissionreactor:th232_fuel_block": {
+            "max_durability": 2000,
+            "heat_per_face": 0.1,
+            "durability_loss": 0
+        },
+        "gtmfissionreactor:triple_th232_fuel_block": {
+            "max_durability": 6000,
+            "heat_per_face": 0.2,
+            "durability_loss": 0
+        },
+        "gtmfissionreactor:u233_fuel_block": {
+            "max_durability": 10000,
+            "heat_per_face": 4,
+            "durability_loss": 1
+        },
+        "gtmfissionreactor:triple_u233_fuel_block": {
+            "max_durability": 30000,
+            "heat_per_face": 8,
+            "durability_loss": 1
+        }
+    }
+}
