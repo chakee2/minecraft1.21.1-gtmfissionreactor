@@ -1,6 +1,7 @@
 package com.gtmfissionreactor;
 
 import com.gtmfissionreactor.block.FissionFuelBlock;
+import com.gtmfissionreactor.config.ReactorConfig;
 import com.gtmfissionreactor.registration.ReactorRegistration;
 import com.gregtechceu.gtceu.api.capability.GTCapabilityHelper;
 import com.gregtechceu.gtceu.api.data.chemical.material.properties.HazardProperty;
@@ -20,6 +21,8 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.capabilities.Capabilities.ItemHandler;
 import net.neoforged.neoforge.items.IItemHandler;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.ModLoadingContext;
+import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 
 import java.util.ArrayList;
@@ -42,7 +45,11 @@ public class GtmFissionReactorMod {
         // Register all machines/materials.
         ReactorRegistration.init();
 
-        // Fuel and reactor values live in data maps (data/gtmfissionreactor/data_maps/), so packs can change them.
+        // Reactor numbers live in config/gtmfissionreactor-common.toml (synced to clients).
+        ModLoadingContext.get().getActiveContainer().registerConfig(
+                ModConfig.Type.COMMON, ReactorConfig.SPEC, "gtmfissionreactor-common.toml");
+
+        // Fuel block values still live in the fission_fuel data map, so packs can change them.
         modEventBus.addListener(com.gtmfissionreactor.data.DataMaps::register);
 
         // Put our items into GregTech's own tabs, which JEI always indexes.

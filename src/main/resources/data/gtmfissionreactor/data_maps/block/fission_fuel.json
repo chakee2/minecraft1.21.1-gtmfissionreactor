@@ -1,12 +1,12 @@
 {
     "values": {
         "gtmfissionreactor:u235_fuel_block": {
-            "max_durability": 5000,
+            "max_durability": 6000,
             "heat_per_face": 2,
             "durability_loss": 1
         },
         "gtmfissionreactor:triple_u235_fuel_block": {
-            "max_durability": 15000,
+            "max_durability": 18000,
             "heat_per_face": 4,
             "durability_loss": 1
         },

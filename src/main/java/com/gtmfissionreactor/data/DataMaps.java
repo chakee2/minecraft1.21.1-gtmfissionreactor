@@ -12,7 +12,6 @@ public final class DataMaps {
 
     public static void register(RegisterDataMapTypesEvent event) {
         FissionFuelData.register(event);
-        FissionReactorData.register(event);
-        GTCEu.LOGGER.info("GtmFissionReactor: registered data maps fission_fuel and fission_reactor");
+        GTCEu.LOGGER.info("GtmFissionReactor: registered data map fission_fuel");
     }
 }

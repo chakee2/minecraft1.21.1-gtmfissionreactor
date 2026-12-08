@@ -77,7 +77,7 @@ public final class ReactorRegistration {
     public record FuelKind(String id, FissionFuelData single, FissionFuelData triple, float carcinogen) {}
 
     public static final FuelKind[] FUEL_KINDS = {
-            new FuelKind("u235_fuel_block", new FissionFuelData(5_000, 2, 1), new FissionFuelData(15_000, 4, 1), 1),
+            new FuelKind("u235_fuel_block", new FissionFuelData(6_000, 2, 1), new FissionFuelData(18_000, 4, 1), 1),
             new FuelKind("u238_fuel_block", new FissionFuelData(3_000, 0.2, 0.1), new FissionFuelData(9_000, 0.4, 0.1), 1),
             new FuelKind("pu239_fuel_block", new FissionFuelData(4_000, 2.5, 1.5), new FissionFuelData(12_000, 5.0, 1.5), 1),
             new FuelKind("pu241_fuel_block", new FissionFuelData(8_000, 3, 1), new FissionFuelData(24_000, 6, 1), 1),
