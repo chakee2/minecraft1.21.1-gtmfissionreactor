@@ -380,8 +380,7 @@ public class FissionReactorMachine extends WorkableElectricMultiblockMachine {
         RecipeLogic.Status current = getRenderState().getValue(GTMachineModelProperties.RECIPE_LOGIC_STATUS);
         // SUSPEND drives the warning overlay on the front screen while overheated.
         RecipeLogic.Status wanted = isFormed() && isOverheated() ? RecipeLogic.Status.SUSPEND
-                : isRunning() ? RecipeLogic.Status.WORKING
-                : current == RecipeLogic.Status.WORKING ? RecipeLogic.Status.IDLE : current;
+                : isRunning() ? RecipeLogic.Status.WORKING : RecipeLogic.Status.IDLE;
         if (wanted != current) {
             setRenderState(getRenderState().setValue(GTMachineModelProperties.RECIPE_LOGIC_STATUS, wanted));
         }

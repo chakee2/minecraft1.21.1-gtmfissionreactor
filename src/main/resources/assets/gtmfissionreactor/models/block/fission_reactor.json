@@ -11,7 +11,7 @@
         "parent": "gtceu:block/machine/template/cube_all/sided",
         "textures": {
           "all": "gtceu:block/casings/mechanic/machine_casing_turbine_steel",
-          "overlay_front": "gtmfissionreactor:block/fission_reactor_controller_overlay"
+          "overlay_front": "gtmfissionreactor:block/fission_reactor_controller_overlay_black"
         }
       }
     },
@@ -30,7 +30,7 @@
         "parent": "gtceu:block/machine/template/cube_all/sided",
         "textures": {
           "all": "gtceu:block/casings/mechanic/machine_casing_turbine_steel",
-          "overlay_front": "gtmfissionreactor:block/fission_reactor_controller_overlay"
+          "overlay_front": "gtmfissionreactor:block/fission_reactor_controller_overlay_black"
         }
       }
     },
